@@ -13,7 +13,7 @@ toc:
 ---
 
 
-🧬 **Our book chapter has been published**
+🧬 **Our book chapter has been published!**
 
 Our chapter, **“Toward Responsive Polymer Actuators Based on Novel Composite Structures,”** has been published in *Smart Polymers for Sensing Technologies* (Springer Series in Materials Science, Vol. 360, 2026).
 
@@ -25,14 +25,13 @@ The chapter reviews three major categories of stimuli-responsive polymer actuato
 
 🌡 **Thermo-responsive polymers** — including 4D-printed PLA–TPU shape-memory polymers with shape fixity of up to 100%; LCST hydrogels, such as Al-alginate/PNIPAM interpenetrating polymer networks, with reported compressive strength of 6.3 MPa and stretchability of 9.95×; and TPMS-structured composites designed to improve the uniformity of Joule heating.
 
-🧲 **Magneto-responsive polymers** — including Fe₃O₄-filled composites for remote actuation, untethered star-shaped hydrogel microgrippers for handling cancer cells, and dual-trigger magnetic shape-memory polymers with reported shape recovery of up to 70%.
+🧲 **Magneto-responsive polymers** — including $\text{Fe}_3\text{O}_4$-filled composites for remote actuation, untethered star-shaped hydrogel microgrippers for handling cancer cells, and dual-trigger magnetic shape-memory polymers with reported shape recovery of up to 70%.
 
 A key takeaway is the growing importance of coupled electro-chemo-thermo-mechanical models for the predictive design of responsive polymer composites.
 
-🔗 **Read the chapter:** [https://doi.org/10.1007/978-3-032-21977-0_3]
+🔗 **Read the chapter:** [Link](https://doi.org/10.1007/978-3-032-21977-0_3)
 
 I am grateful to my co-authors, **Majid Baniassadi, Mostafa Baghani, and Hamid Shahsavari**, for their collaboration.
-
 
 ---
 
